@@ -1,0 +1,23 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "daocoding-claude-plugins",
+  "description": "DaoCoding plugin marketplace — channel plugins and skills for Claude Code, used by Apex Learn members and the broader open-source community",
+  "owner": {
+    "name": "DaoCoding",
+    "email": "cody@apexlearn.org"
+  },
+  "plugins": [
+    {
+      "name": "teams-channel",
+      "description": "Microsoft Teams channel for Claude Code — messaging bridge with Bot Framework, built-in access control, and multi-user support. Sister of the official telegram, imessage, and discord channel plugins.",
+      "author": "DaoCoding",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/daocoding/claude-teams.git",
+        "sha": "5dd216829fb5574e80209428d4b0a608d7a18059"
+      },
+      "homepage": "https://github.com/daocoding/claude-teams"
+    }
+  ]
+}
